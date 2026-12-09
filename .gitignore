@@ -11,6 +11,9 @@ playwright/.cache/
 dist/
 coverage/
 
+# Editor temporary files
+tempCodeRunnerFile.js
+
 # Logs
 npm-debug.log*
 yarn-debug.log*
